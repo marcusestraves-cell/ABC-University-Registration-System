@@ -27,5 +27,29 @@ A centralized relational database system for ABC University to manage department
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/marcusestraves-cell/ABC-University-Registration-System.git
-   cd <your-repo-name>
+   cd ABC-University-Registration-System
    ```
+2. **Open MySQL Workbench** (or MySQL CLI) and connect to your local MySQL 8.0 server.
+3. **Create and populate the database:**
+   - Open `University_Registration_System_SQL.sql` (in the SQL folder).
+   - Execute the entire script to create the `abc_university` schema, all 7 tables, constraints, sample records, and verification queries.
+4. **Verify installation:**
+   - Run `SHOW TABLES;` and `SELECT * FROM Registration;` to confirm all 7 tables and sample data are loaded properly.
+5. **Testing & Maintenance (optional):**
+   - Review the testing scripts and backup/restore evidence in `Testing and Maintenance/` to verify constraint enforcement and database recovery.
+
+## Repository Information & Folder Structure
+
+- **GitHub Repository:** https://github.com/marcusestraves-cell/ABC-University-Registration-System
+- **Author:** Marcus Dayawon
+
+```text
+ABC-University-Registration-System/
+├── Database Design/
+├── SQL Implementation/
+│   └── University_Registration_System_SQL.sql
+├── Testing and Maintenance/
+├── Documentation/
+├── README.md
+└── University_Course_Registration_Final_Report.pdf
+```
